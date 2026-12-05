@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | RutaBus</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/formularios.css">
+  <script src="../js/contacto.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="navigation">
+      <a class="brand" href="../index.html" aria-label="RutaBus, inicio">Ruta<span>Bus</span></a>
+      <nav aria-label="Menú principal">
+        <a href="../index.html">Rutas</a>
+        <a href="horarios.html">Horarios</a>
+        <a href="contacto.html" aria-current="page">Contacto</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <h1>Contáctanos</h1>
+    <p class="intro">Escríbenos si tienes dudas sobre las rutas y los horarios de los buses universitarios.</p>
+    <section class="form-panel" aria-label="Formulario de contacto">
+      <form id="formulario-contacto" aria-describedby="nota-formulario">
+        <div class="form-grid">
+          <div class="field">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" autocomplete="name" maxlength="100" required>
+          </div>
+          <div class="field">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" autocomplete="email" maxlength="254" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" maxlength="2000" required></textarea>
+        </div>
+        <p id="nota-formulario">Formulario de demostración. Los datos no se envían ni se guardan.</p>
+        <button type="submit">Enviar</button>
+      </form>
+      <div id="resultado-contacto" class="result" role="status" aria-live="polite" hidden></div>
+    </section>
+  </main>
+  <footer>RutaBus · Prototipo del taller de Control de Versiones</footer>
+</body>
+</html>
