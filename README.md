@@ -14,4 +14,4 @@ La página principal incluye el menú Rutas, Horarios y Contacto, y una tabla co
 
 Abre `index.html` en un navegador web.
 
-Las páginas `horarios.html` y `contacto.html` se crearán más adelante en la rama `paginas-nuevas`. Hasta entonces, sus enlaces del menú estarán pendientes.
+Las páginas `html/horarios.html` y `html/contacto.html` se crearán más adelante en la rama `paginas-nuevas`. Hasta entonces, sus enlaces del menú estarán pendientes.

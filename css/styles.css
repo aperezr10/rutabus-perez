@@ -13,8 +13,12 @@ h1 { margin: 0 0 12px; font-size: clamp(26px, 4vw, 36px); }
 .intro { color: #526176; margin: 0 0 28px; line-height: 1.6; }
 .table-container { overflow-x: auto; background: white; border: 1px solid #d9e0e8; border-radius: 8px; }
 table { width: 100%; border-collapse: collapse; min-width: 600px; text-align: left; }
-caption { text-align: left; padding: 18px; font-weight: bold; }
+caption { text-align: left; padding: 20px; font-weight: bold; border-bottom: 1px solid #d9e0e8; }
 thead { color: #fff; background: #1b304a; }
-th, td { padding: 18px; }
-tbody th { color: #934400; }
+th, td { padding: 18px 20px; }
+thead th { font-size: 14px; }
+tbody th { color: #934400; white-space: nowrap; }
+tbody tr + tr { border-top: 1px solid #d9e0e8; }
+tbody tr:nth-child(even) { background: #f4f6f9; }
+tbody td:nth-child(3), tbody td:nth-child(4) { font-variant-numeric: tabular-nums; white-space: nowrap; }
 footer { padding: 20px 24px; background: #1b304a; color: #fff; text-align: center; font-size: 14px; }
